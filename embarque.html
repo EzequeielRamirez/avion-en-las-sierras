@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es-UY"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Embarque · Avión en las Sierras</title><meta name="description" content="Anotate para ser de los primeros en dormir en el avión."><meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="Embarque · Avión en las Sierras"><meta property="og:image" content="assets/img/r5.jpg">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="marca" href="index.html"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 30l4-1 12-4 14-5-12-14 5-1 18 9 12-4c5-1 8 0 7 3-1 2-4 3-8 5L16 31 4 33zM8 27L3 17l4-1 8 8z"/></svg><span>Avión en las Sierras</span></a>
+<button id="menu" aria-expanded="false">MENÚ</button><nav><a href="index.html">Despegue</a><a href="historia.html">Bitácora</a><a href="nave.html">La nave</a><a href="a-bordo.html">A bordo</a><a href="hangar.html">Hangar</a><a href="destino.html">Destino</a><a href="embarque.html" aria-current="page">Embarque</a><a href="tripulacion.html">Tripulación</a></nav></header>
+<main><section class="portada"><img src="assets/img/r12.jpg" alt="Render del interior" class="capa"><div class="velo"></div>
+<div class="wrap"><span class="kicker">Embarque</span><h1>Reservá tu <em>lugar en la fila</em></h1><p>Todavía no se toman reservas. Generá tu tarjeta de embarque y mandala por Instagram para que sepan que querés subir.</p></div></section>
+<section class="pad"><div class="wrap dos"><form>
+<label>Tu nombre<input id="nombre" maxlength="28" required autocomplete="name" placeholder="Nombre y apellido"></label>
+<label>¿Cuántos suben?<select id="cant"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 A 8</option></select></label>
+<label>Fecha soñada<select id="mes"><option>DIC 2027</option><option>ENE 2028</option><option>FEB 2028</option><option>MAR 2028</option><option>OTOÑO 2028</option><option>SIN FECHA</option></select></label>
+<button class="btn full">Descargar mi tarjeta</button>
+<a class="btn" href="https://ig.me/m/avionenlassierras" target="_blank" rel="noopener">Enviar mensaje en Instagram</a>
+<p id="ok" role="status" style="color:var(--oro)"></p></form>
+<div><canvas id="pase" width="1200" height="520" aria-label="Vista previa de tu tarjeta de embarque"></canvas>
+<p class="muted" style="font-size:.85rem;margin-top:1rem">Tus datos no se guardan ni se envían: la tarjeta se arma en tu dispositivo. El precio todavía no está definido.</p></div></div></section></main>
+<a class="siguiente" href="tripulacion.html"><span class="kicker">Siguiente tramo →</span><h2>Tripulación</h2></a>
+<footer><div class="wrap"><img src="assets/img/logo.png" alt="Logo Avión en las Sierras" class="" loading="lazy"><p>Ruta 12, a metros de Ruta 60 · Minas, Lavalleja, Uruguay<br>Proyecto en construcción.</p>
+<p><a href="https://www.instagram.com/avionenlassierras/" target="_blank" rel="noopener">Instagram @avionenlassierras ↗</a></p></div></footer>
+<div class="vuelo"><i></i><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 30l4-1 12-4 14-5-12-14 5-1 18 9 12-4c5-1 8 0 7 3-1 2-4 3-8 5L16 31 4 33zM8 27L3 17l4-1 8 8z"/></svg></div>
+<script src="assets/app.js"></script></body></html>
